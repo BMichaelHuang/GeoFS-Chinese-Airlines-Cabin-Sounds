@@ -4,7 +4,7 @@
 // @version      1.45
 // @description  nothing
 // @author       zm
-// @match        https://www.geo-fs.com/geofs.php?v=3.9
+// @match        https://www.geo-fs.com/geofs.php?v=4.0
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=geo-fs.com
 // @grant        none
 // ==/UserScript==
